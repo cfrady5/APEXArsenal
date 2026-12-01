@@ -26,11 +26,12 @@ export const links = {
 };
 
 /**
- * Registration and submissions opened 1 December 2026, so actions are live by
- * default. Setting NEXT_PUBLIC_SUBMISSIONS_OPEN=false grays out every submit /
- * manage / marketplace-access / explore action again and restores the notes.
+ * Registration and submissions are not open yet. While true, every account /
+ * submit / manage / marketplace-access / explore action renders grayed out and
+ * the home banner and notes show OPENING_NOTE. Set NEXT_PUBLIC_SUBMISSIONS_OPEN=true
+ * (or change this default) to open them.
  */
-export const SUBMISSIONS_CLOSED = process.env.NEXT_PUBLIC_SUBMISSIONS_OPEN === "false";
+export const SUBMISSIONS_CLOSED = process.env.NEXT_PUBLIC_SUBMISSIONS_OPEN !== "true";
 export const OPENING_NOTE = "Note: Registration and submissions open 1 December, 2026";
 
 /** True when a link is still pointing at the help-desk fallback. */
